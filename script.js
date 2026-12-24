@@ -1,31 +1,34 @@
 document.getElementById('year').textContent = new Date().getFullYear();
 
-document.getElementById('requestForm').addEventListener('submit', function (event) {
-  event.preventDefault();
-  const service = document.getElementById('service').value;
-  const country = document.getElementById('country').value;
-  const contact = document.getElementById('contact').value.trim();
-  const notes = document.getElementById('notes').value.trim();
+const requestForm = document.getElementById('requestForm');
 
-  const message = [
-    'Hello, I would like to request a virtual SMS number.',
-    'Service: ' + service,
-    'Country: ' + country,
-    'Contact: ' + contact,
-    notes ? 'Additional details: ' + notes : ''
-  ].filter(Boolean).join('\n');
+requestForm.addEventListener('submit', function (event) {
+event.preventDefault();
 
-  const whatsappNumber = ''; // Add your WhatsApp number in international format, digits only.
-  if (!whatsappNumber) {
-    const blob = new Blob([message], {type: 'text/plain'});
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'relaysms-request.txt';
-    link.click();
-    URL.revokeObjectURL(url);
-    alert('Your request has been downloaded as a text file. Add your WhatsApp number in script.js to enable direct WhatsApp requests.');
-    return;
-  }
-  window.open('https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(message), '_blank');
+const service = document.getElementById('service').value;
+const country = document.getElementById('country').value;
+const contact = document.getElementById('contact').value.trim();
+const notes = document.getElementById('notes').value.trim();
+
+const message = [
+'New RelaySMS business SMS request',
+'',
+'Service: ' + service,
+'Destination: ' + country,
+'Email: ' + contact,
+'Campaign details: ' + (notes || 'Not provided')
+].join('\n');
+
+const blob = new Blob([message], { type: 'text/plain' });
+const url = URL.createObjectURL(blob);
+const link = document.createElement('a');
+
+link.href = url;
+link.download = 'relaysms-business-request.txt';
+link.click();
+
+URL.revokeObjectURL(url);
+
+document.getElementById('formMessage').textContent =
+'Your request has been prepared. Please send the downloaded file to RelaySMS support.';
 });
