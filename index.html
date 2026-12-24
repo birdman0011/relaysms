@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Simple virtual SMS verification service.">
+  <title>RelaySMS — Virtual SMS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">R</span> Relay<span>SMS</span></a>
+    <nav><a href="#how">How it works</a><a href="#faq">FAQ</a><a class="nav-cta" href="#request">Get a number</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> VIRTUAL SMS VERIFICATION</div>
+      <h1>Get your verification<br><span>code, without the wait.</span></h1>
+      <p class="hero-copy">Request a virtual number for a supported service. We’ll check availability and send your code when it arrives.</p>
+      <a class="button primary" href="#request">Request a number <span>→</span></a>
+      <div class="trust-row"><span>● Simple requests</span><span>● Human support</span><span>● Clear pricing</span></div>
+    </section>
+
+    <section class="request-section" id="request">
+      <div class="section-heading"><div><div class="eyebrow">PLACE A REQUEST</div><h2>What do you need?</h2></div><span class="step">01 / REQUEST</span></div>
+      <form id="requestForm" class="request-card">
+        <label for="service">Choose a service</label>
+        <select id="service" required>
+          <option value="">Select a service</option>
+          <option>WhatsApp</option><option>Telegram</option><option>Google</option>
+          <option>Facebook</option><option>Instagram</option><option>TikTok</option>
+          <option>Other / Not listed</option>
+        </select>
+        <label for="country">Country</label>
+        <select id="country" required>
+          <option value="">Select a country</option>
+          <option>United States</option><option>United Kingdom</option><option>Canada</option>
+          <option>Ghana</option><option>Other — confirm availability</option>
+        </select>
+        <label for="contact">Your email or WhatsApp contact</label>
+        <input id="contact" type="text" placeholder="Where should we send your update?" required>
+        <label for="notes">Additional details <span class="optional">OPTIONAL</span></label>
+        <textarea id="notes" rows="3" placeholder="Any extra information…"></textarea>
+        <button class="button primary submit" type="submit">Prepare request <span>→</span></button>
+        <p class="fine-print">Submitting prepares a request message only. Availability and price must be confirmed before payment.</p>
+      </form>
+      <div class="notice"><span class="notice-icon">i</span><p><strong>Good to know</strong><br>Numbers are subject to availability and the target service’s rules. Do not use virtual numbers to impersonate others, bypass security, or access accounts you don’t own.</p></div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="eyebrow">A STRAIGHTFORWARD PROCESS</div><h2>How it works</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Send your request</h3><p>Choose the service and country you need.</p></article>
+        <article><span>02</span><h3>We confirm availability</h3><p>We check the supplier and confirm the price before you pay.</p></article>
+        <article><span>03</span><h3>Receive your code</h3><p>If available, we provide the number and relay the received code to you.</p></article>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="eyebrow">NEED TO KNOW</div><h2>Frequently asked questions</h2>
+      <details><summary>Is every number available immediately?</summary><p>No. Availability depends on the supplier and the service. We confirm before accepting payment.</p></details>
+      <details><summary>When do I pay?</summary><p>Wait for a price and availability confirmation. This starter site does not collect payments.</p></details>
+      <details><summary>What if a code doesn’t arrive?</summary><p>Contact support with your request details. Any replacement or refund policy should be agreed before payment.</p></details>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">R</span> Relay<span>SMS</span></a><p>Virtual SMS requests · Availability varies</p><small>© <span id="year"></span> RelaySMS. Use services responsibly.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
