@@ -3,173 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Simple virtual SMS verification service.">
-<title>RelaySMS — Virtual SMS</title>
+<meta name="description" content="Business SMS messaging services by RelaySMS.">
+<title>RelaySMS — Business SMS</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="topbar">
-<a class="brand" href="#"><span class="brand-mark">R</span> Relay<span>SMS</span></a>
+<a class="brand" href="#">
+<span class="brand-mark">R</span> Relay<span>SMS</span>
+</a>
 <nav>
+<a href="#services">Services</a>
 <a href="#how">How it works</a>
-<a href="#faq">FAQ</a>
-<a class="nav-cta" href="#request">Get a number</a>
+<a class="nav-cta" href="#request">Get started</a>
 </nav>
 </header>
 
 <main>
 <section class="hero">
-<div class="eyebrow"><span class="dot"></span> VIRTUAL SMS VERIFICATION</div>
-<h1>Get your verification<br><span>code, without the wait.</span></h1>
-<p class="hero-copy">Request a virtual number for a supported service. We'll check availability and send your code when it arrives.</p>
-<a class="button primary" href="#request">Request a number <span>→</span></a>
+<div class="eyebrow">
+<span class="dot"></span> BUSINESS SMS MESSAGING
+</div>
+
+<h1>Reach your customers.<br>
+<span>One message at a time.</span>
+</h1>
+
+<p class="hero-copy">
+Simple business SMS messaging for promotions, customer updates
+and important announcements.
+</p>
+
+<a class="button primary" href="#request">
+Request SMS service <span>→</span>
+</a>
+
 <div class="trust-row">
+<span>● Business messaging</span>
 <span>● Simple requests</span>
 <span>● Human support</span>
-<span>● Clear pricing</span>
+</div>
+</section>
+
+<section class="how" id="services">
+<div class="eyebrow">WHAT WE OFFER</div>
+<h2>Business SMS services</h2>
+
+<div class="steps">
+<article>
+<span>01</span>
+<h3>Promotional SMS</h3>
+<p>Share offers, sales and business promotions with customers.</p>
+</article>
+
+<article>
+<span>02</span>
+<h3>Customer updates</h3>
+<p>Send important updates, reminders and announcements.</p>
+</article>
+
+<article>
+<span>03</span>
+<h3>Bulk SMS requests</h3>
+<p>Request messaging for larger customer audiences.</p>
+</article>
 </div>
 </section>
 
 <section class="request-section" id="request">
 <div class="section-heading">
 <div>
-<div class="eyebrow">PLACE AN ORDER</div>
-<h2>What do you need?</h2>
+<div class="eyebrow">GET STARTED</div>
+<h2>Request a service</h2>
 </div>
-<span class="step">01 / ORDER</span>
+<span class="step">01 / REQUEST</span>
 </div>
 
 <form id="requestForm" class="request-card">
-
-<label for="service">Choose a service</label>
+<label for="service">What do you need?</label>
 <select id="service" required>
 <option value="">Select a service</option>
-<option value="WhatsApp">WhatsApp</option>
-<option value="Telegram">Telegram</option>
-<option value="Google">Google</option>
-<option value="Facebook">Facebook</option>
-<option value="Instagram">Instagram</option>
-<option value="TikTok">TikTok</option>
-<option value="Other">Other / Not listed</option>
+<option>Promotional SMS</option>
+<option>Customer updates</option>
+<option>Bulk SMS campaign</option>
 </select>
 
-<label for="country">Country</label>
+<label for="country">Message destination</label>
 <select id="country" required>
 <option value="">Select a country</option>
-<option value="United States">United States</option>
-<option value="United Kingdom">United Kingdom</option>
-<option value="Canada">Canada</option>
+<option>United States</option>
+<option>United Kingdom</option>
+<option>Canada</option>
 </select>
 
-<label for="email">Email address</label>
-<input
-id="email"
-type="email"
-placeholder="Enter your email address"
-autocomplete="email"
-required
->
+<label for="contact">Your email address</label>
+<input id="contact" type="email"
+placeholder="you@example.com" required>
 
-<label for="contact">
-WhatsApp number
+<label for="notes">Tell us about your campaign
 <span class="optional">OPTIONAL</span>
 </label>
-<input
-id="contact"
-type="tel"
-placeholder="Your WhatsApp number"
-autocomplete="tel"
->
+<textarea id="notes" rows="3"
+placeholder="Approximate number of messages and your business needs..."></textarea>
 
-<label for="notes">
-Additional details
-<span class="optional">OPTIONAL</span>
-</label>
-<textarea
-id="notes"
-rows="3"
-placeholder="Any extra information..."
-></textarea>
-
-<div class="price-display">
-<span>Order total</span>
-<strong id="priceDisplay">Select a service and country</strong>
-</div>
-
-<button
-class="button primary submit"
-id="payButton"
-type="submit"
->
-Pay Now <span>→</span>
+<button class="button primary submit" type="submit">
+Prepare request <span>→</span>
 </button>
 
-<p class="fine-print" id="paymentMessage">
-Sample prices are displayed in Ghana cedis.
-Availability must be confirmed before payment.
+<p id="formMessage" class="fine-print">
+Submit your request for a service and pricing confirmation.
 </p>
-
-<p id="formMessage" role="status" aria-live="polite"></p>
 </form>
 
 <div class="notice">
 <span class="notice-icon">i</span>
 <p>
-<strong>Good to know</strong><br>
-Numbers are subject to availability and the target service's
-rules. Only use numbers for accounts you own or are authorized
-to access.
+<strong>Important</strong><br>
+Messages must comply with applicable messaging laws.
+Only contact recipients who have given the required consent.
 </p>
 </div>
 </section>
 
 <section class="how" id="how">
-<div class="eyebrow">A STRAIGHTFORWARD PROCESS</div>
+<div class="eyebrow">A SIMPLE PROCESS</div>
 <h2>How it works</h2>
+
 <div class="steps">
 <article>
 <span>01</span>
-<h3>Choose your number</h3>
-<p>Select your preferred service and country.</p>
+<h3>Send a request</h3>
+<p>Tell us what kind of business SMS service you need.</p>
 </article>
+
 <article>
 <span>02</span>
-<h3>Make payment</h3>
-<p>Pay securely through Paystack after availability is confirmed.</p>
+<h3>Receive a quote</h3>
+<p>We review your request and confirm availability and pricing.</p>
 </article>
+
 <article>
 <span>03</span>
-<h3>Receive your code</h3>
-<p>We process your order and send your number and code.</p>
+<h3>Get started</h3>
+<p>Proceed after the service and payment details are confirmed.</p>
 </article>
 </div>
-</section>
-
-<section class="faq" id="faq">
-<div class="eyebrow">NEED TO KNOW</div>
-<h2>Frequently asked questions</h2>
-
-<details>
-<summary>Is every number available immediately?</summary>
-<p>No. Availability depends on the supplier and service.</p>
-</details>
-
-<details>
-<summary>How can I pay?</summary>
-<p>Payments will be processed securely through Paystack.</p>
-</details>
-
-<details>
-<summary>What if a code doesn't arrive?</summary>
-<p>Contact support with your order reference. Any replacement or refund will follow the published order policy.</p>
-</details>
 </section>
 </main>
 
 <footer>
-<a class="brand" href="#"><span class="brand-mark">R</span> Relay<span>SMS</span></a>
-<p>Virtual SMS requests · Availability varies</p>
-<small>© <span id="year"></span> RelaySMS. Use services responsibly.</small>
+<a class="brand" href="#">
+<span class="brand-mark">R</span> Relay<span>SMS</span>
+</a>
+<p>Business SMS messaging</p>
+<small>© <span id="year"></span> RelaySMS. All rights reserved.</small>
 </footer>
 
 <script src="script.js"></script>
