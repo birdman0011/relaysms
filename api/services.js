@@ -11,7 +11,7 @@ return res.status(500).json({ error: "API key is not configured" });
 
 try {
 const response = await fetch(
-"https://prod-v3.pvadeals.com/v3/api/services",
+"https://prod-v3.pvadeals.com/v3/api/services/all",
 {
 method: "GET",
 headers: {
